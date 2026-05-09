@@ -1,0 +1,6 @@
+build/
+*.prof
+*.dat
+kenken_profiles.txt
+global_ladder.txt
+.DS_Store
